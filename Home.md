@@ -13,8 +13,13 @@ This is the fan I will be modifying. I do not use it since I have a room fan alr
 
 The first step will be to disassemble the fan and reverse the motors wiring so that instead of blowing, it will suck in any smoke produced from soldering. 
 
-![image](https://github.com/user-attachments/assets/b30c6ac5-960f-4adc-be42-7c4f7be076d7)
+![image](https://github.com/user-attachments/assets/11155493-4fa1-418b-a5e6-45c42194423f)
 
 This is what the fan looks like when the three screws are removed from the face cover.
-After this step there are two more screws holding the motor in place and can be seen in the figure above.
+After this step there are two more screws holding the motor in place and need to be removed in order to easily access the motor's wires.
 
+![image](https://github.com/user-attachments/assets/b30c6ac5-960f-4adc-be42-7c4f7be076d7)
+
+![image](https://github.com/user-attachments/assets/043ab55e-f8cb-4ad1-b9a0-df074510b36e)
+
+These two screws were the ones being referenced to in the previous step and go where the two empty holes are. After they are removed the motor can be easily taken off and next are the to remove
