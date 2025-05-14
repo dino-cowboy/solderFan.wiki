@@ -1,1 +1,1 @@
-Welcome to the solderFan wiki!
+# Welcome to the solderFan wiki!
