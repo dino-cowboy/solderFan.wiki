@@ -16,10 +16,10 @@ The first step will be to disassemble the fan and reverse the motors wiring so t
 ![image](https://github.com/user-attachments/assets/11155493-4fa1-418b-a5e6-45c42194423f)
 
 This is what the fan looks like when the three screws are removed from the face cover.
-After this step there are two more screws holding the motor in place and need to be removed in order to easily access the motor's wires.
+After this step there are two more screws holding the frame in place and can be removed to easily access the motor's wires, but it is not necessary to do so.
 
 ![image](https://github.com/user-attachments/assets/b30c6ac5-960f-4adc-be42-7c4f7be076d7)
 
 ![image](https://github.com/user-attachments/assets/043ab55e-f8cb-4ad1-b9a0-df074510b36e)
 
-These two screws were the ones being referenced to in the previous step and go where the two empty holes are. After they are removed the motor can be easily taken off and next are the to remove
+These two screws were the ones being referenced to in the previous step and go where the two empty holes are. After they are removed the rotor can be easily taken off and next step is to remove the only two visible screws remaining to remove the stator.
