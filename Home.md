@@ -59,7 +59,7 @@ I will be using Shapr3D to model a new front face for the desk fan. I will be re
 ![image](https://github.com/user-attachments/assets/3daec472-88fe-44f5-945e-97b82a8132b2)
 
 
-These are pictures of my final design for the new face of the fan. The STL file can be downloaded int he repository files.
+These are pictures of my final design for the new face of the fan. The 3MF file can be downloaded via the repository files.
 
 After ordering the design from Craftcloud using the PLA+ material and the surprise me color option, I waited for my newly designed product to come in the mail.
 
