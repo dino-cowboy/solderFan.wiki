@@ -24,4 +24,6 @@ After this step there are two more screws holding the rotor and stator in place,
 
 These two screws were the ones being referenced to in the previous step and go where the two empty holes are seen in the first image. After they are removed, the rotor and stator can be easily taken off. The next optional step is to remove the last two visible screws which are holding the frame in place.
 
+![image](https://github.com/user-attachments/assets/89d90c3b-3542-47d6-af75-d40ddc1ff50a)
+
 
