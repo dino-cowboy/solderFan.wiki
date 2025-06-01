@@ -10,7 +10,7 @@ This is the journey I took to reverse engineer a desk fan into a fan for solderi
 
 
 
-This is the fan I will be modifying. I do not use it since I have a room fan already so I want to give it a new life where it will be put to use.
+This is the fan I will be modifying. I do not use it since I have a larger fan for my room already so I want to give it a new life where it will be put to use.
 
 
 The first step will be to disassemble the fan and reverse the motors wiring so that instead of blowing, it will suck in any smoke produced from soldering. 
@@ -85,7 +85,7 @@ This is the printed model that came from Craftcloud. It looks great and feels du
 ![IMG_7238](https://github.com/user-attachments/assets/0b5810bb-e6fc-4f3c-ba57-03a8896cc3e0)
 
 
-The next step is to put the carbon filter into its holder. I bought a pack of carbon filters off Ebay for around $5 and they fit perfectly, their dimensions are 5.11 x 0.38 x 5.11 inches.
+The next step is to put the carbon filter into its front holder.
 
 ![IMG_7235](https://github.com/user-attachments/assets/30d82215-9919-49e5-b210-70c983f61d00)
 
@@ -105,4 +105,4 @@ This is the final product fully assembled.
 ![IMG_7240](https://github.com/user-attachments/assets/d2964d4e-38c0-4df2-a240-88cbf9961c54)
 
 
-REFLECTION: I have two revisions that I would make for future models. One would be to make the total height shorter by about 7mm, this design decision would be mostly for aesthetic reasons. The second would be to move the screw holes on the face where the filter goes more towards the outer lip. This is so that the screws do not stress the inner circle of the product. Overall, I am very pleased with the final product and this was a fun project to help learn CAD with Shapr3D.
+REFLECTION: I have two revisions that I would make for future models. One would be to make the total height shorter by about 7mm, this design decision would be mostly for aesthetic reasons. The second would be to move the screw holes on the face where the filter go more towards the outer lip. This is so that the screws do not stress the inner circle of the product. Overall, I am very pleased with the final product and this was a fun project to help learn CAD with Shapr3D.
