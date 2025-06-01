@@ -63,3 +63,46 @@ These are pictures of my final design for the new face of the fan. The 3MF file 
 
 After ordering the design from Craftcloud using the PLA+ material and the surprise me color option, I waited for my newly designed product to come in the mail.
 
+
+![IMG_7230](https://github.com/user-attachments/assets/7ef0c977-8726-4726-b93c-d2670f507984)
+
+
+![IMG_7231](https://github.com/user-attachments/assets/92c2b8f5-c46c-4f28-b008-6f1119489e57)
+
+
+![IMG_7232](https://github.com/user-attachments/assets/73e03985-1aa3-4912-8ff6-be0018eb5942)
+
+
+![IMG_7233](https://github.com/user-attachments/assets/27dbc5a5-3371-4c44-ba69-df861779580d)
+
+
+This is the printed model that came from Craftcloud. It looks great and feels durable, I am extremely happy with how the model turned out. Now it is time to assemble the part onto the fan using the original screws and the screw holes within the design. 
+
+
+![IMG_7234](https://github.com/user-attachments/assets/c0c440e3-ecb4-4a31-9133-cf493cdd3361)
+
+
+![IMG_7238](https://github.com/user-attachments/assets/0b5810bb-e6fc-4f3c-ba57-03a8896cc3e0)
+
+
+The next step is to put the carbon filter into its holder. I bought a pack of carbon filters off Ebay for around $5 and they fit perfectly, their dimensions are 5.11 x 0.38 x 5.11 inches.
+
+![IMG_7235](https://github.com/user-attachments/assets/30d82215-9919-49e5-b210-70c983f61d00)
+
+After inserting the filter, I am putting screws and plates I had laying around into the holes on the face where the filter goes. The plates are from a broken pair of helping hands I had laying around and the screws are just machine screws.
+
+
+![IMG_7236](https://github.com/user-attachments/assets/d1364d51-4922-4dbe-af92-89cb6b3b0ad9)
+
+
+This is the final product fully assembled.
+
+
+![IMG_7239](https://github.com/user-attachments/assets/f0c68f3d-f468-446e-a1df-71871db897dd)
+
+
+
+![IMG_7240](https://github.com/user-attachments/assets/d2964d4e-38c0-4df2-a240-88cbf9961c54)
+
+
+REFLECTION: I have two revisions that I would make for future models. One would be to make the total height shorter by about 7mm, this design decision would be mostly for aesthetic reasons. The second would be to move the screw holes on the face where the filter goes more towards the outer lip. This is so that the screws do not stress the inner circle of the product. Overall, I am very pleased with the final product and this was a fun project to help learn CAD with Shapr3D.
