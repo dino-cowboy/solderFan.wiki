@@ -2,12 +2,10 @@
 
 This is the journey I took to reverse engineer a desk fan into a fan for soldering.
 
-
 ![image](https://github.com/user-attachments/assets/52cb36a6-ed76-400d-992f-3804a9e9fbbd)
 
  
 ![image](https://github.com/user-attachments/assets/d4ffb124-0053-40c7-9422-bbdb8e68dfd2)
-
 
 
 This is the fan I will be modifying. I do not use it since I have a larger fan for my room already so I want to give it a new life where it will be put to use.
@@ -35,7 +33,7 @@ These two screws were the ones being referenced to in the previous step and go w
 ![image](https://github.com/user-attachments/assets/89d90c3b-3542-47d6-af75-d40ddc1ff50a)
 
 
-Now we must analyze the wiring between the motor and the switch as well as the ground line. All we have to do is cut both wires and flip the rotor so that it will begin to turn the fan counterclockwise which will cause it to suck instead of blowing.
+Now we must analyze the wiring between the motor and the switch as well as the ground line. All we have to do is cut both wires and flip the rotor so that it will begin to turn the fan counterclockwise which will cause it to suck instead of blow.
 
 
 ![image](https://github.com/user-attachments/assets/68c501bf-a1c3-4914-a7bd-8d2d0f92e0de)
@@ -50,7 +48,7 @@ This is what the finished product looks like after resoldering
 And the picture above is the fan fully assembled without the top since we will soon be replacing it with a custom 3D printed part.
 
 
-I will be using Shapr3D to model a new front face for the desk fan. I will be reusing the 3 face screws that the fan already uses and I will be using carbon filters that i bought from eBay and their dimensions are 5.11 x 5.11 inches.
+I will be using Shapr3D to model a new front face for the desk fan. I am reusing the 3 face screws that the fan already uses and I will be using carbon filters that I bought from eBay and their dimensions are 5.11 x 5.11 inches.
 
 
 ![image](https://github.com/user-attachments/assets/839ec79e-3ae7-4aaa-a7cf-3ecc24036cde)
@@ -61,7 +59,7 @@ I will be using Shapr3D to model a new front face for the desk fan. I will be re
 
 These are pictures of my final design for the new face of the fan. The 3MF file can be downloaded via the repository files.
 
-After ordering the design from Craftcloud using the PLA+ material and the surprise me color option, I waited for my newly designed product to come in the mail.
+After ordering the design from Craftcloud using the PLA+ material and the "surprise me" color option, I waited for my newly designed product to come in the mail.
 
 
 ![IMG_7230](https://github.com/user-attachments/assets/7ef0c977-8726-4726-b93c-d2670f507984)
@@ -89,7 +87,7 @@ The next step is to put the carbon filter into its front holder.
 
 ![IMG_7235](https://github.com/user-attachments/assets/30d82215-9919-49e5-b210-70c983f61d00)
 
-After inserting the filter, I am putting screws and plates I had laying around into the holes on the face where the filter goes. The plates are from a broken pair of helping hands I had laying around and the screws are just machine screws.
+After inserting the filter, I am putting screws and plates I had laying around into the holes on the face where the filter goes. The plates are from a broken pair of helping hands and the screws are machine screws.
 
 
 ![IMG_7236](https://github.com/user-attachments/assets/d1364d51-4922-4dbe-af92-89cb6b3b0ad9)
@@ -105,4 +103,4 @@ This is the final product fully assembled.
 ![IMG_7240](https://github.com/user-attachments/assets/d2964d4e-38c0-4df2-a240-88cbf9961c54)
 
 
-REFLECTION: I have two revisions that I would make for future models. One would be to make the total height shorter by about 7mm, this design decision would be mostly for aesthetic reasons. The second would be to move the screw holes on the face where the filter go more towards the outer lip. This is so that the screws do not stress the inner circle of the product. Overall, I am very pleased with the final product and this was a fun project to help learn CAD with Shapr3D.
+REFLECTION: I have two revisions that I would make for future models. One would be to make the total height shorter by about 7mm, this design decision would simply be for aesthetic reasons. The second would be to move the screw holes on the face where the filter go more towards the outer lip. This is so that the screws do not cause physical strain within the inner circle of the product. Overall, I am very pleased with the final product and this was a fun project to help learn CAD with Shapr3D.
